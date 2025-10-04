@@ -1,0 +1,9 @@
+{
+  "name": "project-root",
+  "private": true,
+  "scripts": {
+    "start:backend": "cd backend; npm run start",
+    "dev:backend": "cd backend; npm run dev"
+  },
+  "workspaces": []
+}
